@@ -1,0 +1,67 @@
+{
+  "usuarios": [
+    {
+      "email": "usuario1@dominio.com.br",
+      "nome": "Usuário da Silva",
+      "senha": "user@123",
+      "tipo": "padrao",
+      "ativo": true
+    },
+    {
+      "email": "usuario2@dominio.com.br",
+      "nome": "Usuário de Oliveira",
+      "senha": "user@234",
+      "tipo": "padrao",
+      "ativo": false
+    },
+    {
+      "email": "usuario3@dominio.com.br",
+      "nome": "Usuário das Neves",
+      "senha": "user@321",
+      "tipo": "padrao",
+      "ativo": true
+    },
+    {
+      "email": "colaborador1@dominio.com.br",
+      "nome": "Colaborador de Assis",
+      "senha": "colab@123",
+      "tipo": "colaborador",
+      "ativo": true
+    },
+    {
+      "email": "colaborador2@dominio.com.br",
+      "nome": "Colaborador das Dores",
+      "senha": "colab@321",
+      "tipo": "colaborador",
+      "ativo": true
+    },
+    {
+      "email": "colaborador3@dominio.com.br",
+      "nome": "Colaborador da Rocha",
+      "senha": "colab@234",
+      "tipo": "colaborador",
+      "ativo": false
+    },
+    {
+      "email": "admin@dominio.com.br",
+      "nome": "Administrador do Sistema",
+      "senha": "admin@123",
+      "tipo": "administrador",
+      "ativo": true
+    },
+    {
+      "email": "admin2@dominio.com.br",
+      "nome": "Administrador do Sistema (Bloqueado)",
+      "senha": "adminblock@123",
+      "tipo": "administrador",
+      "ativo": false
+    },
+    {
+      "email": "suporte@dominio.com.br",
+      "nome": "Equipe de Suporte",
+      "senha": "suporte@12345",
+      "tipo": "suporte",
+      "ativo": true
+    }
+  ]
+}
